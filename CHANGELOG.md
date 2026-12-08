@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the nscd cookbook.
 
+## [7.0.1](https://github.com/sous-chefs/nscd/compare/v7.0.0...v7.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** run the protected-file target check ([48767b9](https://github.com/sous-chefs/nscd/commit/48767b9ab9217577c904ba39173611a18d0c1d64))
+
 ## [7.0.0](https://github.com/sous-chefs/nscd/compare/v6.0.8...v7.0.0) (2026-05-06)
 
 
